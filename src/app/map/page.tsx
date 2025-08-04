@@ -1,8 +1,8 @@
 'use client';
-
+import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import { InsectObservation } from "@/types";
-import MapBlock from "@/components/MapBlock";
+const MapBlock = dynamic(() => import('@/components/MapBlock'), { ssr: false });
 import sampleData from "@/data/observations.json"; // ✅ Import sample data
 
 export default function MapPage() {
