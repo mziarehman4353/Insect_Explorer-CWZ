@@ -1,0 +1,210 @@
+[
+  {
+    "id": "obs5",
+    "species": "flavescens",
+    "genus": "Pantala",
+    "imageUrl": "/insect-images/5.jpg",
+    "location": {
+      "region": "IPB Garden",
+      "latitude": -6.6001,
+      "longitude": 106.8052
+    },
+    "habitat": "wetland",
+    "dateObserved": "2025-08-03T09:30:00Z",
+    "tags": ["dragonfly", "flying"],
+    "behavior": "gliding above rain puddle",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Odonata",
+      "family": "Libellulidae",
+      "genus": "Pantala",
+      "species": "flavescens"
+    },
+    "observer": "Chan",
+    "keyTraits": "Long slender abdomen, orange-yellow body"
+  },
+  {
+    "id": "obs6",
+    "species": "pilatoi",
+    "genus": "Pristaulacus",
+    "imageUrl": "/insect-images/6.jpg",
+    "location": {
+      "region": "Bogor Botanical Garden",
+      "latitude": -6.5973,
+      "longitude": 106.8062
+    },
+    "habitat": "forest edge",
+    "dateObserved": "2025-08-03T10:45:00Z",
+    "tags": ["parasitoid", "rare"],
+    "behavior": "crawling on bark",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Hymenoptera",
+      "family": "Aulacidae",
+      "genus": "Pristaulacus",
+      "species": "pilatoi"
+    },
+    "observer": "Annie",
+    "keyTraits": "Slender body, long ovipositor"
+  },
+  {
+    "id": "obs7",
+    "species": "melanogaster",
+    "genus": "Drosophila",
+    "imageUrl": "/insect-images/7.jpg",
+    "location": {
+      "region": "IPB Garden",
+      "latitude": -6.6005,
+      "longitude": 106.8059
+    },
+    "habitat": "lab zone",
+    "dateObserved": "2025-08-03T11:15:00Z",
+    "tags": ["fruit fly", "tiny"],
+    "behavior": "hovering near rotten fruit",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Diptera",
+      "family": "Drosophilidae",
+      "genus": "Drosophila",
+      "species": "melanogaster"
+    },
+    "observer": "Natt",
+    "keyTraits": "Red eyes, small body, rapid flight"
+  },
+  {
+    "id": "obs8",
+    "species": "japonica",
+    "genus": "Oxya",
+    "imageUrl": "/insect-images/8.jpg",
+    "location": {
+      "region": "Bogor Botanical Garden",
+      "latitude": -6.5968,
+      "longitude": 106.8058
+    },
+    "habitat": "grassland",
+    "dateObserved": "2025-08-03T13:00:00Z",
+    "tags": ["grasshopper", "jumping"],
+    "behavior": "resting on grass blade",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Orthoptera",
+      "family": "Acrididae",
+      "genus": "Oxya",
+      "species": "japonica"
+    },
+    "observer": "Darren",
+    "keyTraits": "Green body, powerful hind legs"
+  },
+  {
+    "id": "obs9",
+    "species": "tisbaceus",
+    "genus": "Ypthima",
+    "imageUrl": "/insect-images/9.jpg",
+    "location": {
+      "region": "IPB Garden",
+      "latitude": -6.6007,
+      "longitude": 106.8064
+    },
+    "habitat": "shrubby zone",
+    "dateObserved": "2025-08-03T10:20:00Z",
+    "tags": ["butterfly", "bush"],
+    "behavior": "fluttering near leaf litter",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Lepidoptera",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "species": "tisbaceus"
+    },
+    "observer": "Annie",
+    "keyTraits": "Brown wings with eyespots, weak flyer"
+  },
+  {
+    "id": "obs10",
+    "species": "marginatus",
+    "genus": "Camponotus",
+    "imageUrl": "/insect-images/10.jpg",
+    "location": {
+      "region": "Bogor Botanical Garden",
+      "latitude": -6.5970,
+      "longitude": 106.8056
+    },
+    "habitat": "under log",
+    "dateObserved": "2025-08-03T08:55:00Z",
+    "tags": ["ant", "worker"],
+    "behavior": "carrying leaf fragment",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Hymenoptera",
+      "family": "Formicidae",
+      "genus": "Camponotus",
+      "species": "marginatus"
+    },
+    "observer": "Chan",
+    "keyTraits": "Large black ant, strong mandibles"
+  },
+  {
+    "id": "obs11",
+    "species": "vulgaris",
+    "genus": "Vespula",
+    "imageUrl": "/insect-images/11.jpg",
+    "location": {
+      "region": "IPB Garden",
+      "latitude": -6.5998,
+      "longitude": 106.8063
+    },
+    "habitat": "flowering area",
+    "dateObserved": "2025-08-03T12:00:00Z",
+    "tags": ["wasp", "predator"],
+    "behavior": "hovering near flowers",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Hymenoptera",
+      "family": "Vespidae",
+      "genus": "Vespula",
+      "species": "vulgaris"
+    },
+    "observer": "Natt",
+    "keyTraits": "Yellow-black stripes, aggressive sting"
+  },
+  {
+    "id": "obs12",
+    "species": "albopictus",
+    "genus": "Aedes",
+    "imageUrl": "/insect-images/12.jpg",
+    "location": {
+      "region": "Bogor Botanical Garden",
+      "latitude": -6.5969,
+      "longitude": 106.8061
+    },
+    "habitat": "pond edge",
+    "dateObserved": "2025-08-03T17:30:00Z",
+    "tags": ["mosquito", "vector"],
+    "behavior": "resting on leaf",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Diptera",
+      "family": "Culicidae",
+      "genus": "Aedes",
+      "species": "albopictus"
+    },
+    "observer": "Darren",
+    "keyTraits": "Black with white stripes, disease carrier"
+  }
+]

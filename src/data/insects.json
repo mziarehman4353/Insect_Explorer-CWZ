@@ -1,0 +1,56 @@
+[
+  {
+    "genus": "Apis",
+    "species": "mellifera",
+    "imageUrl": "/sample-bee.jpg",
+    "behavior": "Foraging",
+    "dateObserved": "2025-08-01T14:32:00Z",
+    "location": {
+      "region": "Central Java",
+      "coordinates": {
+        "latitude": -7.565,
+        "longitude": 110.825
+      }
+    },
+    "habitat": "Flowering field",
+    "observer": "Zia Ul Rehman",
+    "keyTraits": "Yellow-black stripes, medium size, gentle behavior",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Hymenoptera",
+      "family": "Apidae",
+      "genus": "Apis",
+      "species": "mellifera"
+    },
+    "tags": ["pollinator", "honeybee"]
+  },
+  {
+    "genus": "Coccinella",
+    "species": "septempunctata",
+    "imageUrl": "/sample-ladybug.jpg",
+    "behavior": "Predatory",
+    "dateObserved": "2025-07-29T10:12:00Z",
+    "location": {
+      "region": "Surakarta",
+      "coordinates": {
+        "latitude": -7.575,
+        "longitude": 110.825
+      }
+    },
+    "habitat": "Shrubs",
+    "observer": "Ahmad",
+    "keyTraits": "Red body with black spots",
+    "classification": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Coleoptera",
+      "family": "Coccinellidae",
+      "genus": "Coccinella",
+      "species": "septempunctata"
+    },
+    "tags": ["beneficial", "ladybug"]
+  }
+]
