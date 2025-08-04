@@ -8,7 +8,7 @@ export default function AddPage() {
       <h1 className="text-2xl font-semibold mb-4 text-gray-800">Add New Observation</h1>
       <ImageUploadForm
         onAdd={() => {
-          alert("✅ Observation uploaded to Firebase!");
+          alert("✅ Observation uploaded!");
         }}
       />
     </main>
