@@ -57,7 +57,7 @@ export default function Opening({ onContinue }: Readonly<{ onContinue: () => voi
           <ul className="text-left text-gray-900 mb-6 list-disc list-inside text-sm md:text-base">
             <li><strong>Organizers</strong> – Dr. Windra Priawandiputra for their planning and vision</li>
             <li><strong>Professors</strong> – for their insightful knowledge</li>
-            <li><strong>Committee</strong> – for smooth coordination</li>
+            <li><strong>Committee</strong> – for smooth coordination Specially for Mbah Ashaa</li>
             <li><strong>All Participants</strong> – for creating a great environment</li>
           </ul>
 
@@ -65,10 +65,10 @@ export default function Opening({ onContinue }: Readonly<{ onContinue: () => voi
           <div className="bg-white/50 rounded p-4 mb-6 shadow-inner border border-blue-200">
             <h2 className="text-lg font-semibold text-blue-800 mb-2">💙 My Group Members</h2>
             <ul className="text-gray-800 list-disc list-inside text-sm">
-              <li>Annie</li>
-              <li>Chan</li>
-              <li>Darren</li>
-              <li>Natt</li>
+              <li>Annie from Pakistan</li>
+              <li>Chan from Myanmar</li>
+              <li>Darren from Australia</li>
+              <li>Natt from Thailand</li>
             </ul>
           </div>
 
